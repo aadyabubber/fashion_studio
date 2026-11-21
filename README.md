@@ -1,0 +1,1 @@
+Fashion Studio: a campaign image generator, built by Aadya Bubber.
