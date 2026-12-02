@@ -1,0 +1,42 @@
+[
+  {
+    "id": "top-01",
+    "category": "top",
+    "name": "White long-sleeve linen shirt",
+    "colour": "white",
+    "fabric": "linen",
+    "fit": "relaxed, loose",
+    "detail": "band collar with V-neck opening, long sleeves, curved hem",
+    "photo": "photos/garments/top-01.jpg"
+  },
+  {
+    "id": "bottom-01",
+    "category": "bottom",
+    "name": "Light wash distressed denim shorts",
+    "colour": "light blue",
+    "fabric": "cotton denim",
+    "fit": "high-waisted, relaxed",
+    "detail": "five pockets, distressed panels, rolled hem",
+    "photo": "photos/garments/bottom-01.jpg"
+  },
+  {
+    "id": "dress-01",
+    "category": "dress",
+    "name": "Patchwork denim corset and belted skirt set",
+    "colour": "blue and navy",
+    "fabric": "cotton denim",
+    "fit": "fitted bodice, flared skirt",
+    "detail": "two-piece set, corset top with straps, contrast panels, belt",
+    "photo": "photos/garments/dress-01.jpg"
+  },
+  {
+    "id": "outer-01",
+    "category": "outerwear",
+    "name": "Orange single-breasted blazer",
+    "colour": "orange",
+    "fabric": "woven fabric",
+    "fit": "tailored, relaxed",
+    "detail": "notch lapels, two-button front, flap pockets",
+    "photo": "photos/garments/outer-01.jpg"
+  }
+]
